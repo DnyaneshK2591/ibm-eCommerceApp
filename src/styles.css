@@ -1,0 +1,17 @@
+:root {
+  --primary: #4f46e5; --primary-dark: #4338ca;
+  --bg: #f8fafc; --surface: #ffffff; --text: #0f172a; --muted: #64748b; --border: #e2e8f0;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+a { color: var(--primary); text-decoration: none; }
+img { max-width: 100%; height: auto; }
+.container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
+.section-title { font-size: clamp(1.4rem, 3vw, 1.9rem); margin: 2rem 0 1rem; }
+/* Responsive product grid: 1 col on phones → 4 cols on desktops */
+.grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+@media (max-width: 480px) { .grid { grid-template-columns: repeat(2, 1fr); gap: .75rem; } }
+.btn { background: var(--primary); color: #fff; border: 0; border-radius: 8px; padding: .65rem 1.2rem; font-weight: 700; cursor: pointer; font-size: .95rem; transition: background .2s; }
+.btn:hover { background: var(--primary-dark); }
+input, select, textarea { width: 100%; padding: .65rem .8rem; border: 1px solid var(--border); border-radius: 8px; font: inherit; background: var(--surface); }
+input:focus, select:focus, textarea:focus, .btn:focus-visible { outline: 2px solid var(--primary); outline-offset: 1px; }
